@@ -205,3 +205,49 @@ p{
     background-color: #c9483e;
     color: #f3ebc8;
 }
+#history-heading{
+    font-size: 1.5em;
+}
+.timeline{
+    border-left: 2px solid #7a1a14;
+    padding-left: 40px;
+    margin-top: 30px;
+}
+
+.event{
+    position: relative;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 30px;
+    padding-bottom: 40px;
+}
+
+.event::before{
+    content: "";
+    position: absolute;
+    left: -47.5px;
+    top: 2px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #c9483e;
+}
+
+.event time{
+    color: #c9483e; 
+    font-weight: bold;
+}
+.event h3{
+    margin: 0 0 6px;
+    font-size: 1.4em;
+}
+
+.event p{
+    margin: 0; 
+    color: #b9a88f;
+    line-height: 1.7;
+}
+
+#history-heading p{
+    margin-top: -20px;
+}

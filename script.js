@@ -1,3 +1,9 @@
+const album=document.getElementById("album");
+const tracks=document.getElementById("nav-tracks");
+const history=document.getElementById("history");
+const band=document.getElementById("band");  
+
+
 const first=document.getElementById("1");
 const second=document.getElementById("1");
 const third=document.getElementById("1");
