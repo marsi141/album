@@ -89,10 +89,10 @@ p{
 }
 #tracks-cover h1{
     font-size: 100px;
-    margin-top: -20px;
+    margin-top: -30px;
 }
 #tracks-cover h3{
-    margin-top: -50px;
+    margin-top: -75px;
 }
 #tracks-cover img{
     height: 500px;
@@ -101,3 +101,33 @@ p{
     height: 550px;
 }
 
+#tracks-list hr{
+    margin-top: -20px;
+    margin-bottom: -20px;
+}
+
+#tracks-list{
+   margin-top: 0px;
+   font-size: 1.5em;
+}
+
+#previous, #next{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 8px 10px;
+    font-size: 1.5em;
+    cursor: pointer;
+}
+.track:first-child{
+    border-top: 1px solid white;
+}
+.track{
+    display: flex;
+    justify-content: space-between;
+   border-bottom: 1px solid white;
+   padding: 20px;
+}
+#tracks-info{
+    flex: 1;
+    min-width: 0;
+}
