@@ -251,3 +251,51 @@ p{
 #history-heading p{
     margin-top: -20px;
 }
+
+#members{
+    margin-top: 50px;
+    display: flex;
+    gap: 100px;
+    width: auto;
+}
+
+#members h3{
+    color: #c9483e;
+    margin-top: -15px;
+}
+.member{
+    border: 1px solid #c9483e;
+    padding: 20px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    border-radius: 5px;
+}
+
+#dive-page img{
+    height: 400px;
+}
+
+#album-list{
+    display: flex;
+    gap: 75px;
+}
+
+#album-list h3{
+    color: #c9483e;
+}
+
+#album-list p{
+    margin-top: -10px;
+}
+
+#album-list h1{
+     margin-top: -20px;
+}
+
+#dive-heading{
+    font-size: 1.25em;
+}
+
+#dive-heading h4{
+    margin-top: -20px;
+}
